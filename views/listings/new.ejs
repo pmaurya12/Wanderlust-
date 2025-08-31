@@ -1,0 +1,56 @@
+<% layout("/layouts/boilerplate.ejs") -%>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Wanderlust</title>
+    </head>
+
+    <body>
+
+        <div class="row mt-1">
+            <div class="col-8 offset-2">
+                <h3>Create a New Listing</h3>
+                <form action="/listings" method="post">
+                    <div class="mb-3"> <label for="title" class="form-label">Title</label>
+                        <input id="title" type="text" name="Listing[title]" placeholder="enter title"
+                            class="form-control">
+                    </div>
+
+                    <div class="mb-3"><label for="description" class="form-label">Description</label>
+                        <textarea type="text" name="Listing[description]" placeholder="enter description"
+                            class="form-control"></textarea>
+                    </div>
+
+                    <div class="mb-3"> <label for="image" class="form-label">Image Link</label>
+                        <input type="text" name="Listing[image]" placeholder="enter image URL/Link"
+                            class="form-control">
+                    </div>
+                    <div class="row">
+                        <div class="mb-3 col-md-4"><label for="price" class="form-label">Price</label>
+                        <input type="number" name="Listing[price]" placeholder="enter price" class="form-control">
+                    </div>
+
+                    <div class="mb-3 col-md-8"><label for="country" class="form-label">Country</label>
+                        <input type="text" name="Listing[country]" placeholder="enter country" class="form-control">
+                    </div>
+                    </div>
+
+                    
+
+                    <div class="mb-3"><label for="location" class="form-label">Location</label>
+                        <input type="text" name="Listing[location]" placeholder="enter location" class="form-control">
+                    </div>
+
+                    <button class="btn add-btn">Add</button>
+                </form>
+            </div>
+
+        </div>
+
+
+    </body>
+
+    </html>

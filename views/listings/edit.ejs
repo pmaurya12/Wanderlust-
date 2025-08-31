@@ -1,0 +1,54 @@
+<% layout("/layouts/boilerplate.ejs") -%>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+
+    <body>
+        <div class="row mt-1">
+            <div class="col-8 offset-2">
+                <h3>Edit your Listing</h3>
+                <form action="/listings/<%= listing._id %>?_method=PUT" method="post">
+                    <div class="mb-3"> <label for="title" class="form-label">Title</label>
+                        <input id="title" type="text" name="Listing[title]" class="form-control"
+                            value="<%= listing.title %>">
+                    </div>
+
+                    <div class="mb-3"><label for="description" class="form-label">Description</label>
+                        <textarea type="text" name="Listing[description]"
+                            class="form-control"><%= listing.description %></textarea>
+                    </div>
+
+                    <div class="mb-3"> <label for="image" class="form-label">Image Link</label>
+                        <input type="text" name="Listing[image]" class="form-control" value="<%= listing.image %>">
+                    </div>
+                    <div class="row">
+                        <div class="mb-3 col-md-4"><label for="price" class="form-label">Price</label>
+                            <input type="number" name="Listing[price]" class="form-control"
+                                value="<%= listing.price %>">
+                        </div>
+
+                        <div class="mb-3 col-md-8"><label for="country" class="form-label">Country</label>
+                            <input type="text" name="Listing[country]" class="form-control"
+                                value="<%= listing.country %>">
+                        </div>
+                    </div>
+
+                    <div class="mb-3"><label for="location" class="form-label">Location</label>
+                        <input type="text" name="Listing[location]" class="form-control"
+                            value="<%= listing.location %>">
+                    </div>
+                    <button class="btn add-btn">Edit</button>
+                </form>
+            </div>
+
+        </div>
+
+    </body>
+
+    </html>
